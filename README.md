@@ -10,6 +10,8 @@
 
 Campus Manager is an intelligent system for automating student housing distribution based on multiple criteria including academic priority, special needs, distance from campus, and family status. The system provides a fair, transparent, and data-driven approach to campus accommodation assignments.
 
+**Техническая документация текущего MVP (контракт для переноса):** [docs/MVP_DOCUMENTATION.md](docs/MVP_DOCUMENTATION.md)
+
 ## ✨ Features
 
 - **🎯 Smart Distribution Algorithm** - Multi-criteria scoring system with priority handling
